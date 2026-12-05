@@ -1,38 +1,78 @@
+:root {
+    --purple: #7851a9;
+    --background: #000000;
+    --text: #ffffff;
+}
+
+body {
+    background-color: var(--background);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+}
+
 .App {
-  text-align: center;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 20px;
+    text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+h1 {
+    color: #b794f4;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.counter, .filtered-list {
+    background-color: var(--purple);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+button, .btn-default {
+    background-color: black;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
 }
 
-.App-link {
-  color: #61dafb;
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    color: black;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background-color: black;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 5px;
+}
+
+.dropdown-menu {
+    background-color: black;
+}
+
+.dropdown-menu > li > a {
+    color: white;
+}
+
+.dropdown-menu > li > a:hover,
+.dropdown-menu > li > a:focus {
+    background-color: var(--purple);
+    color: white;
+}
+
+.btn-default:hover,
+.btn-default:focus,
+.open > .dropdown-toggle.btn-default {
+    background-color: black;
+    color: white;
 }
